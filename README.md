@@ -77,7 +77,7 @@ src/
 1. Clone the repository:
 
 ```
-git clone https://github.com/yourusername/finance-dashboard.git
+git clone https://github.com/rainafatimah/finance_dashboard.git
 ```
 
 2. Navigate to the project folder:
