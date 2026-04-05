@@ -121,7 +121,7 @@ npm run dev
 
 ## 🔗 Live Demo
 
-(Add your deployed link here — Vercel/Netlify)
+https://finance-dashboard-eight-tawny.vercel.app/
 
 ---
 
